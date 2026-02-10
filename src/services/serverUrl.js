@@ -1,0 +1,1 @@
+export const serverUrl = 'https://mediaplayerserver-cu6l.onrender.com'
